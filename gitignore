@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment
+.env
+.env.local
+.env.production
+*.pem
+*.key
+*.crt
+
+# Build
+dist/
+build/
+.next/
+
+# Docker
+docker-compose.override.yml
+
+# Database
+data/
+*.dump
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Tailscale
+*.state
+
+# Secrets
+secrets/
+credentials/

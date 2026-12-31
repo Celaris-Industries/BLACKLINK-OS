@@ -1,0 +1,116 @@
+BLACKLINK PROPRIETARY LICENSE v1.0
+
+Copyright (c) 2024-present BLACKLINK OS Contributors. All rights reserved.
+
+1. DEFINITIONS
+
+"Software" means the BLACKLINK OS source code, documentation, configuration
+files, build scripts, assets, and any associated materials contained in this
+repository.
+
+"VEIL Protocol" means the Verified Encrypted Intelligence Layer, including
+its specification, reference implementation, algorithms, data structures,
+and associated documentation.
+
+"Licensor" means the original author(s) and copyright holder(s) of the
+Software.
+
+"You" means the individual or entity exercising rights under this License.
+
+2. GRANT OF RIGHTS
+
+Subject to the terms of this License, the Licensor grants You a limited,
+non-exclusive, non-transferable, non-sublicensable, revocable right to:
+
+  a) View and study the source code for personal, educational, or
+     evaluation purposes only.
+
+  b) Fork this repository on GitHub for the sole purpose of submitting
+     pull requests back to the original repository, if and when outside
+     contributions are accepted.
+
+3. RESTRICTIONS
+
+You may NOT, without prior written permission from the Licensor:
+
+  a) Use the Software or any portion of it in production, commercial, or
+     operational environments.
+
+  b) Copy, modify, merge, publish, distribute, sublicense, sell, or
+     otherwise make available the Software or derivative works based on it.
+
+  c) Use the Software to provide services to third parties, whether as a
+     hosted service, SaaS product, managed service, or in any other form.
+
+  d) Reverse engineer, decompile, or disassemble any compiled or
+     obfuscated portions of the Software, except to the extent that
+     applicable law expressly permits such activity notwithstanding this
+     limitation.
+
+  e) Remove, alter, or obscure any copyright notices, license terms,
+     attribution notices, or proprietary markings in the Software.
+
+  f) Use the name "BLACKLINK," "BLACKLINK OS," "VEIL," "Verified Encrypted
+     Intelligence Layer," "QUARTERMASTER," or any associated trademarks,
+     logos, or branding in connection with any product, service, or project
+     without prior written permission.
+
+  g) Use the VEIL Protocol specification, in whole or in part, to implement
+     compatible or competing systems without a separate written license
+     from the Licensor.
+
+  h) Train machine learning or artificial intelligence models on the
+     Software or its documentation.
+
+4. INTELLECTUAL PROPERTY
+
+The Software, including but not limited to the VEIL Protocol, all module
+designs, architectural patterns, field hardware specifications, data
+ontology structures, and user interface designs, constitutes proprietary
+intellectual property of the Licensor.
+
+All rights not expressly granted in this License are reserved by the
+Licensor.
+
+5. CONTRIBUTIONS
+
+If outside contributions are accepted in the future, any contributions
+submitted to this repository will be subject to a Contributor License
+Agreement (CLA) requiring assignment of all intellectual property rights
+in the contribution to the Licensor.
+
+6. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS," WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+7. TERMINATION
+
+This License is effective until terminated. Your rights under this License
+will terminate automatically without notice if You fail to comply with any
+of its terms. Upon termination, You must destroy all copies of the Software
+in Your possession or control.
+
+8. GOVERNING LAW
+
+This License shall be governed by and construed in accordance with the laws
+of the State of Wisconsin, United States, without regard to its conflict of
+law provisions.
+
+9. SEVERABILITY
+
+If any provision of this License is held to be unenforceable, that provision
+shall be modified only to the extent necessary to make it enforceable, and
+the remaining provisions shall continue in full force and effect.
+
+10. ENTIRE AGREEMENT
+
+This License constitutes the entire agreement between You and the Licensor
+regarding the Software and supersedes all prior agreements and
+understandings, whether written or oral.
+
+For licensing inquiries, contact the repository owner.
